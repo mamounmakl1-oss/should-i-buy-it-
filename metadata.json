@@ -1,0 +1,6 @@
+{
+  "name": "Should I Buy It?",
+  "description": "An elegant, AI-powered purchasing decision assistant that helps you evaluate whether to buy an item by asking 5 smart questions and giving a final verdict.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
